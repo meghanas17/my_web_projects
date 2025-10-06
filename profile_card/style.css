@@ -1,0 +1,177 @@
+/* Google Fonts - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 370px;
+  width: 100%;
+  background: #fff;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36%;
+  width: 100%;
+  border-radius: 24px 24px 0 0;
+  background-color: #4070f4;
+}
+.image {
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: #4070f4;
+  padding: 3px;
+  margin-bottom: 10px;
+  z-index: 1;
+}
+.image .profile-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+.profile-card .text-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+  margin-top: 10px;
+  text-align: center;
+}
+.text-data .name {
+  font-size: 22px;
+  font-weight: 500;
+}
+.text-data .job {
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.profile-card .media-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.media-buttons .link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.media-buttons .link:hover {
+  transform: scale(1.1);
+}
+.linkedin {
+  background-color: #0077b5;
+}
+.instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+.github {
+  background-color: #333;
+}
+.gmail {
+  background-color: #EA4335; /* Gmail red color */
+}
+
+/* Material Icons adjustment */
+.material-icons {
+  font-size: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 400px) {
+  .profile-card {
+    max-width: 100%;
+    padding: 20px 15px;
+  }
+  
+  .image {
+    height: 130px;
+    width: 130px;
+  }
+  
+  .text-data .name {
+    font-size: 20px;
+  }
+  
+  .text-data .job {
+    font-size: 14px;
+  }
+  
+  .media-buttons {
+    gap: 10px;
+  }
+  
+  .media-buttons .link {
+    height: 38px;
+    width: 38px;
+    font-size: 16px;
+  }
+  
+  .material-icons {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 320px) {
+  .image {
+    height: 120px;
+    width: 120px;
+  }
+  
+  .text-data .name {
+    font-size: 18px;
+  }
+  
+  .media-buttons {
+    gap: 8px;
+  }
+  
+  .media-buttons .link {
+    height: 36px;
+    width: 36px;
+    font-size: 15px;
+  }
+  
+  .material-icons {
+    font-size: 17px;
+  }
+}
